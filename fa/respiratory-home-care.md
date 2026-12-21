@@ -4,7 +4,7 @@
 
 اگه با آدم‌های دیگه زندگی می‌کنی، دیر یا زود یکی با سرفه میاد خونه و ظرف یه هفته صدای خونه‌تون شبیه یه ارکستر کوچیک و ناراحت میشه. 🤧 این چپتر درباره‌ی کاری‌ه که تو اون یه هفته باید بکنی.
 
-این چپتر آنفلوآنزا (flu)، COVID-19 و سرماخوردگی‌ها و ویروس‌های هم‌خانواده‌ی RSV رو پوشش میده (RSV مخفف respiratory syncytial virus یا «ویروس سین‌سیشیال تنفسی»ـه؛ یه ویروس رایجه که می‌تونه نوزادها، بعضی بچه‌های کوچیک و سالمندها رو جدی بیمار کنه [18]). برای سرماخوردگی، این سازمان‌ها صفحه‌ی جدایی برای مراقبت در خونه منتشر نکردن، برای همین راهنمای کلی CDC درباره‌ی ویروس‌های تنفسی [2] همونیه که صدق می‌کنه. موضوع اینه که چطور در خونه از یه نفر بیمار مراقبت کنیم و تا جایی که میشه بقیه سالم بمونن.
+این چپتر آنفلوآنزا (flu)، COVID-19 و سرماخوردگی‌ها و ویروس‌های هم‌خانواده‌ی [RSV](#ref-18) رو پوشش میده (RSV مخفف respiratory syncytial virus یا «ویروس سین‌سیشیال تنفسی»ـه؛ یه ویروس رایجه که می‌تونه نوزادها، بعضی بچه‌های کوچیک و سالمندها رو جدی بیمار کنه [18]). برای سرماخوردگی، این سازمان‌ها صفحه‌ی جدایی برای مراقبت در خونه منتشر نکردن، برای همین راهنمای کلی CDC درباره‌ی ویروس‌های تنفسی [2] همونیه که صدق می‌کنه. موضوع اینه که چطور در خونه از یه نفر بیمار مراقبت کنیم و تا جایی که میشه بقیه سالم بمونن.
 
 سه تا چیز قبل از شروع باید بدونی:
 
@@ -254,7 +254,7 @@
 15. WHO, [COVID-19: How is it transmitted? (Q&A)](https://www.who.int/news-room/questions-and-answers/item/coronavirus-disease-covid-19-how-is-it-transmitted)
 16. CDC, [About Influenza](https://www.cdc.gov/flu/about/index.html)
 17. WHO, [COVID-19: Ventilation and air conditioning (Q&A)](https://www.who.int/news-room/questions-and-answers/item/coronavirus-disease-covid-19-ventilation-and-air-conditioning)
-18. CDC, [How RSV Spreads](https://www.cdc.gov/rsv/causes/)
+18. <a id="ref-18"></a>CDC, [How RSV Spreads](https://www.cdc.gov/rsv/causes/)
 19. CDC, [Healthy Habits to Prevent Flu](https://www.cdc.gov/flu/prevention/actions-prevent-flu.html)
 20. CDC, [Medicine Safety and Children (archived 2009 page)](https://archive.cdc.gov/www_cdc_gov/h1n1flu/homecare/medsafetychildren.htm)
 21. CDC, [About COVID-19](https://www.cdc.gov/covid/about/index.html)
