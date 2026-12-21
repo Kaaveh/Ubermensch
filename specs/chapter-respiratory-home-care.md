@@ -41,13 +41,13 @@ Where CDC and WHO differ, follow the newer CDC guidance and mention WHO only whe
    3. Clean the air (fresh outside air, purifying; fan caution).
    4. Masks when sharing space (sick person and caregiver; fit).
    5. Clean hands (when; soap and water or alcohol-based rub).
-   6. Cover coughs and sneezes; tissues into a lined bin.
+   6. Cover coughs and sneezes; tissues thrown away at once, waste in a closed bag.
    7. Clean touched surfaces and keep dishes, towels, bedding separate.
    8. Laundry (don't shake; wash warm/hot per WHO).
    9. Care for the sick person: rest, fluids, food; fever and medicines (public lines only); children not isolated alone; holding a sick child.
    10. Watch everyone else (incubation; caregiver self-monitoring; test or stay away if symptoms start).
    11. When the sick person can go back to normal (CDC 24-hour rule + 5 days of added precautions; relapse rule; longer shedding with weakened immunity; WHO's COVID-specific fixed duration noted as a difference).
-6. `##` Emergency warning signs — CDC flu (children, adults) and CDC COVID-19 lists verbatim with their lead-ins and footnotes; WHO's infant/child signs as an attributed addition. No jokes, no softening. "Call your local emergency number" note beside CDC's US "911".
+6. `##` Emergency warning signs — CDC flu (children, adults) and CDC COVID-19 lists verbatim with their lead-ins and footnotes; WHO's adult danger signs and infant/child signs as attributed additions (verbatim). No jokes, no softening. "Call your local emergency number" note beside CDC's US "911".
 7. `##` Where CDC and WHO differ — only the differences that change what the reader does.
 8. `## Sources`.
 
