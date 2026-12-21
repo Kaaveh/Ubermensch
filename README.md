@@ -9,6 +9,7 @@ This repo is a science-and-philosophy push toward holistic health: health of bod
 # Chapters
 - [Zero: Why measuring biomarkers matters, and why you should do it regularly](./measurement-importance.md)
 - [UV index and bodily health](./uv-index.md)
+- [Home care for contagious respiratory illness](./respiratory-home-care.md)
 
 # 🤝 Collaboration & Support
 This document speaks to two audiences:
